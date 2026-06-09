@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online courses</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="course-catalog">
+      <header class="catalog-header">
+        <p class="catalog-header__subtitle">ENJOY YOUR STUDYING!</p>
+        <h1 class="catalog-header__title">Our online courses</h1>
+      </header>
+
+      <div class="catalog-filter">
+        <nav class="catalog-filter__nav" aria-label="Фильтр по категориям">
+          <button
+            type="button"
+            class="catalog-filter__btn catalog-filter__btn--active"
+            data-filter="all"
+          >
+            All<sup class="catalog-filter__count">17</sup>
+          </button>
+          <button
+            type="button"
+            class="catalog-filter__btn"
+            data-filter="marketing"
+          >
+            Marketing<sup class="catalog-filter__count">4</sup>
+          </button>
+          <button
+            type="button"
+            class="catalog-filter__btn"
+            data-filter="management"
+          >
+            Management<sup class="catalog-filter__count">3</sup>
+          </button>
+
+          <button type="button" class="catalog-filter__btn" data-filter="hr">
+            HR & Recruting <sup class="catalog-filter__count">5</sup>
+          </button>
+          <button
+            type="button"
+            class="catalog-filter__btn"
+            data-filter="design"
+          >
+            Design<sup class="catalog-filter__count">2</sup>
+          </button>
+          <button
+            type="button"
+            class="catalog-filter__btn"
+            data-filter="development"
+          >
+            Development<sup class="catalog-filter__count">3</sup>
+          </button>
+        </nav>
+
+        <div class="catalog-filter__search">
+          <label class="catalog-filter__search-label" for="catalogSearch">
+            search
+          </label>
+          <input
+            type="search"
+            id="catalogSearch"
+            class="catalog-filter__input"
+            placeholder="Search course..."
+            autocomplete="off"
+          />
+          <span class="catalog-filter__icon" aria-hidden="true">
+            <img src="img/search.svg" alt="Search" width="16" height="16" />
+          </span>
+        </div>
+      </div>
+
+      <div class="catalog-grid" id="catalogGrid">
+        <section class="catalog-category" data-category="marketing">
+          <h2 class="catalog-category__title">Marketing</h2>
+          <div class="catalog-category__list">
+            <article
+              class="catalog-item"
+              data-category="marketing"
+              data-order="1"
+            >
+              <div class="catalog-item__image-wrapper">
+                <img
+                  src="img/person.png"
+                  srcset="img/person@2x.png 2x"
+                  alt="The Ultimate Google Ads Training Course"
+                  class="catalog-item__image"
+                />
+              </div>
+              <div class="catalog-item__content">
+                <span class="catalog-item__badge">Marketing</span>
+                <h3 class="catalog-item__title">
+                  The Ultimate Google Ads Training Course
+                </h3>
+                <p class="catalog-item__price">
+                  <span class="catalog-item__price-value">$100</span>
+                  <span class="catalog-item__price-separator">|</span>
+                  <span class="catalog-item__price-author">by Jerome Bell</span>
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="catalog-item"
+              data-category="marketing"
+              data-order="4"
+            >
+              <div class="catalog-item__image-wrapper">
+                <img
+                  src="img/person-4.png"
+                  alt="Brand Management &amp; PR Communications"
+                  class="catalog-item__image"
+                />
+              </div>
+              <div class="catalog-item__content">
+                <span class="catalog-item__badge">Marketing</span>
+                <h3 class="catalog-item__title">
+                  Brand Management &amp; PR Communications
+                </h3>
+                <p class="catalog-item__price">
+                  <span class="catalog-item__price-value">$530</span>
+                  <span class="catalog-item__price-separator">|</span>
+                  <span class="catalog-item__price-author"
+                    >by Kristin Watson</span
+                  >
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="catalog-category" data-category="management">
+          <h2 class="catalog-category__title">Management</h2>
+          <div class="catalog-category__list">
+            <article
+              class="catalog-item"
+              data-category="management"
+              data-order="2"
+            >
+              <div class="catalog-item__image-wrapper">
+                <img
+                  src="img/person-2.png"
+                  alt="Product Management Fundamentals"
+                  class="catalog-item__image"
+                />
+              </div>
+              <div class="catalog-item__content">
+                <span class="catalog-item__badge">Management</span>
+                <h3 class="catalog-item__title">
+                  Product Management Fundamentals
+                </h3>
+                <p class="catalog-item__price">
+                  <span class="catalog-item__price-value">$480</span>
+                  <span class="catalog-item__price-separator">|</span>
+                  <span class="catalog-item__price-author"
+                    >by Marvin McKinney</span
+                  >
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="catalog-item"
+              data-category="management"
+              data-order="6"
+            >
+              <div class="catalog-item__image-wrapper">
+                <img
+                  src="img/person-6.png"
+                  alt="Business Development Management"
+                  class="catalog-item__image"
+                />
+              </div>
+              <div class="catalog-item__content">
+                <span class="catalog-item__badge">Management</span>
+                <h3 class="catalog-item__title">
+                  Business Development Management
+                </h3>
+                <p class="catalog-item__price">
+                  <span class="catalog-item__price-value">$400</span>
+                  <span class="catalog-item__price-separator">|</span>
+                  <span class="catalog-item__price-author"
+                    >by Dianne Russell</span
+                  >
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="catalog-category" data-category="hr">
+          <h2 class="catalog-category__title">HR &amp; Recruiting</h2>
+          <div class="catalog-category__list">
+            <article class="catalog-item" data-category="hr" data-order="3">
+              <div class="catalog-item__image-wrapper">
+                <img
+                  src="img/person-3.png"
+                  alt="HR Management and Analytics"
+                  class="catalog-item__image"
+                />
+              </div>
+              <div class="catalog-item__content">
+                <span class="catalog-item__badge">HR &amp; Recruiting</span>
+                <h3 class="catalog-item__title">HR Management and Analytics</h3>
+                <p class="catalog-item__price">
+                  <span class="catalog-item__price-value">$200</span>
+                  <span class="catalog-item__price-separator">|</span>
+                  <span class="catalog-item__price-author"
+                    >by Leslie Alexander Li</span
+                  >
+                </p>
+              </div>
+            </article>
+
+            <article class="catalog-item" data-category="hr" data-order="8">
+              <div class="catalog-item__image-wrapper">
+                <img
+                  src="img/person-8.png"
+                  alt="Human Resources – Selection and Recruitment"
+                  class="catalog-item__image"
+                />
+              </div>
+              <div class="catalog-item__content">
+                <span class="catalog-item__badge">HR &amp; Recruiting</span>
+                <h3 class="catalog-item__title">
+                  Human Resources – Selection and Recruitment
+                </h3>
+                <p class="catalog-item__price">
+                  <span class="catalog-item__price-value">$150</span>
+                  <span class="catalog-item__price-separator">|</span>
+                  <span class="catalog-item__price-author"
+                    >by Kathryn Murphy</span
+                  >
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="catalog-category" data-category="design">
+          <h2 class="catalog-category__title">Design</h2>
+          <div class="catalog-category__list">
+            <article class="catalog-item" data-category="design" data-order="5">
+              <div class="catalog-item__image-wrapper">
+                <img
+                  src="img/person-5.png"
+                  alt="Graphic Design Basic"
+                  class="catalog-item__image"
+                />
+              </div>
+              <div class="catalog-item__content">
+                <span class="catalog-item__badge">Design</span>
+                <h3 class="catalog-item__title">Graphic Design Basic</h3>
+                <p class="catalog-item__price">
+                  <span class="catalog-item__price-value">$500</span>
+                  <span class="catalog-item__price-separator">|</span>
+                  <span class="catalog-item__price-author">by Guy Hawkins</span>
+                </p>
+              </div>
+            </article>
+
+            <article class="catalog-item" data-category="design" data-order="9">
+              <div class="catalog-item__image-wrapper">
+                <img
+                  src="img/person-9.png"
+                  alt="User Experience. Human-centered Design"
+                  class="catalog-item__image"
+                />
+              </div>
+              <div class="catalog-item__content">
+                <span class="catalog-item__badge">Design</span>
+                <h3 class="catalog-item__title">
+                  User Experience. Human-centered Design
+                </h3>
+                <p class="catalog-item__price">
+                  <span class="catalog-item__price-value">$240</span>
+                  <span class="catalog-item__price-separator">|</span>
+                  <span class="catalog-item__price-author">by Cody Fisher</span>
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="catalog-category" data-category="development">
+          <h2 class="catalog-category__title">Development</h2>
+          <div class="catalog-category__list">
+            <article
+              class="catalog-item"
+              data-category="development"
+              data-order="7"
+            >
+              <div class="catalog-item__image-wrapper">
+                <img
+                  src="img/person-7.png"
+                  alt="Highload Software Architecture"
+                  class="catalog-item__image"
+                />
+              </div>
+              <div class="catalog-item__content">
+                <span class="catalog-item__badge">Development</span>
+                <h3 class="catalog-item__title">
+                  Highload Software Architecture
+                </h3>
+                <p class="catalog-item__price">
+                  <span class="catalog-item__price-value">$600</span>
+                  <span class="catalog-item__price-separator">|</span>
+                  <span class="catalog-item__price-author"
+                    >by Brooklyn Simmons</span
+                  >
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <p class="catalog-empty catalog-empty--hidden" id="catalogEmpty">
+        Курсы не найдены. Попробуйте изменить запрос или категорию.
+      </p>
+
+      <div class="catalog-actions">
+        <button class="catalog-btn-load" type="button" id="loadMoreBtn">
+          <span class="catalog-btn-load__icon" aria-hidden="true">
+            <img src="img/load.svg" alt="Load more" width="24" height="24" />
+          </span>
+          Load more
+        </button>
+
+        <button class="catalog-btn-load" type="button" id="hideBtn" hidden>
+          <span class="catalog-btn-load__icon" aria-hidden="true">
+            <img src="img/load.svg" alt="Load more" width="24" height="24" />
+          </span>
+          Hide
+        </button>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
